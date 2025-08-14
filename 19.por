@@ -1,0 +1,50 @@
+programa
+{
+	inclua biblioteca Matematica --> m
+	
+	funcao inicio()
+	{
+		inteiro conjunto,maior,menor,num,soma=0
+		
+		escreva("Me informe quantos números tem o conjunto: ")
+		leia(conjunto)
+		
+		escreva("Me informe o primeiro numero: ")
+		leia(num)
+
+		menor = num
+		maior = num
+		soma = num
+		
+		para(inteiro i=1; i < conjunto ; i++){
+			
+			escreva("Informe outro número: ")
+			leia(num)
+			
+			se (num < menor){
+				menor = num
+			}
+			 se(num > maior){
+			 	maior = num
+			 }
+			
+			soma += num
+			
+		}
+	
+	escreva("O maior número é ", maior, ", o menor número é ", menor," e a soma de deles dois4 é ", soma)
+	
+	
+	}
+}
+/* $$$ Portugol Studio $$$ 
+ * 
+ * Esta seção do arquivo guarda informações do Portugol Studio.
+ * Você pode apagá-la se estiver utilizando outro editor.
+ * 
+ * @POSICAO-CURSOR = 597; 
+ * @PONTOS-DE-PARADA = ;
+ * @SIMBOLOS-INSPECIONADOS = ;
+ * @FILTRO-ARVORE-TIPOS-DE-DADO = inteiro, real, logico, cadeia, caracter, vazio;
+ * @FILTRO-ARVORE-TIPOS-DE-SIMBOLO = variavel, vetor, matriz, funcao;
+ */
